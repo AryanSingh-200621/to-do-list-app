@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Task Manager Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚀 Smart Task Manager Pro</h1>
+
+<div id="clock"></div>
+
+<input
+type="text"
+id="searchInput"
+placeholder="🔍 Search Tasks">
+
+<div class="input-section">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter Task">
+
+<select id="priority">
+
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+
+</select>
+
+<input
+type="date"
+id="dueDate">
+
+<button onclick="addTask()">
+Add
+</button>
+
+</div>
+
+<div class="stats">
+
+<p>Total: <span id="totalTasks">0</span></p>
+
+<p>Completed: <span id="completedTasks">0</span></p>
+
+</div>
+
+<div class="progress-container">
+
+<div id="progressBar"></div>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
